@@ -1,0 +1,812 @@
+{
+  "config": {
+    "whatsappNumber": "201021981021",
+    "storeName": "كذا ميزة",
+    "englishName": "KAZA MEEZA",
+    "tagline": "تفاصيلك تفرق",
+    "currency": "ج.م",
+    "seasonal": {
+      "ramadanActive": true
+    },
+    "googleSheets": {
+      "enabled": true,
+      "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-zm_DOi4NBEHGf_V17dBGRhsV7-09IYGPJ8JhITPIgu-jQtoeoAO14Hy-Dn869tJ_INlNor20jiK/pub?gid=1584970442&single=true&output=csv",
+      "cacheSeconds": 300,
+      "fallbackToLocalJson": true
+    },
+    "shippingNote": "تُحدد تكلفة الشحن وموعد التوصيل حسب محافظتك عند التأكيد عبر واتساب",
+    "exchangeNote": "سياسة الاستبدال: تُنشر فور اعتمادها من إدارة المتجر",
+    "showReviews": false,
+    "maxWhatsAppItems": 25,
+    "upsellMaxPrice": 75,
+    "copyrightYear": 2026
+  },
+  "brand": {
+    "announcement": "اطلبي كل تفاصيلك في أوردر واحد بسهولة عبر واتساب ✨",
+    "heroEyebrow": "كذا ميزة • تفاصيلك تفرق",
+    "heroTitle": "تفاصيل صغيرة… تفرق في كل إطلالة وهدية",
+    "heroDescription": "إكسسوارات ناعمة، برفانات، تجميل وعناية، هدايا، ألعاب أطفال ومستلزمات يومية في مكان واحد — اختاري واطلبي بسهولة عبر واتساب بدون حساب.",
+    "heroPrimaryCta": "تسوّقي الآن",
+    "heroSecondaryCta": "اختاري هدية",
+    "heroHotspots": [
+      {
+        "productId": "KM-ACC-001",
+        "label": "عقد فراشة",
+        "price": 185,
+        "position": { "top": "16%", "left": "10%" }
+      },
+      {
+        "productId": "KM-PRF-001",
+        "label": "برفان فانيلا",
+        "price": 240,
+        "position": { "bottom": "14%", "right": "10%" }
+      }
+    ],
+    "trustPillars": [
+      {
+        "id": "variety",
+        "icon": "package",
+        "title": "تشكيلة متنوعة بشحنة واحدة",
+        "description": "إكسسوارات، عطور، ألعاب وخردوات يومية تجمعيهم في أوردر واحد."
+      },
+      {
+        "id": "pricing",
+        "icon": "tag",
+        "title": "أسعار واضحة بدون مفاجآت",
+        "description": "السعر معلن بالجنيه المصري على كل منتج قبل ما تضيفيه للسلة."
+      },
+      {
+        "id": "whatsapp",
+        "icon": "message",
+        "title": "طلب سريع عبر واتساب",
+        "description": "بدون تسجيل حساب أو تعقيد — طلبك بيوصلنا مرتب وجاهز للتأكيد."
+      },
+      {
+        "id": "confirmation",
+        "icon": "check",
+        "title": "تأكيد شخصي قبل الشحن",
+        "description": "بنراجع معاكي التوفر وتكلفة الشحن وموعد التوصيل قبل التأكيد النهائي."
+      }
+    ],
+    "orderSteps": [
+      {
+        "step": 1,
+        "title": "اختاري تفاصيلك",
+        "description": "تصفحي الأقسام وأضيفي القطع اللي عجبتك للسلة مع اختيار اللون والكمية."
+      },
+      {
+        "step": 2,
+        "title": "اكتبي اسمك ورقمك",
+        "description": "افتحي السلة، راجعي الإجمالي، واكتبي اسمك ورقم موبايلك المصري فقط."
+      },
+      {
+        "step": 3,
+        "title": "ابعتي الرسالة على واتساب",
+        "description": "بتتفتح محادثة واتساب برسالة منظمة فيها كل منتجاتك — اضغطي «إرسال» وبنأكد معاكي فوراً."
+      }
+    ],
+    "footerDescription": "تفاصيلك تفرق — متجر إلكتروني بسيط وسريع لبيع الإكسسوارات، العطور، التجميل، الهدايا، ومستلزمات الأسرة اليومية."
+  },
+  "palette": {
+    "title": "دليل ألوان الهوية البصرية",
+    "subtitle": "هوية لونية مطوّرة مستوحاة من اللوجو الدائري لمتجر كذا ميزة — انسخي أي كود بضغطة واحدة.",
+    "tokens": [
+      {
+        "id": "ivory",
+        "nameAr": "الأبيض العاجي",
+        "nameEn": "Ivory White",
+        "hex": "#FDF9FA",
+        "cssVar": "--bg-page",
+        "role": "الخلفية الرئيسية (60%)",
+        "usage": "خلفية الصفحات والأسطح الفاتحة لمنح المنتجات مساحة نقية تبرز تفاصيلها.",
+        "isLight": true
+      },
+      {
+        "id": "velvet-pink",
+        "nameAr": "الوردي المخملي",
+        "nameEn": "Velvet Pink",
+        "hex": "#C84B76",
+        "cssVar": "--primary",
+        "role": "اللون الأساسي وأزرار الشراء (CTA)",
+        "usage": "أزرار الإضافة للسلة، الشعار النصي، شارات التميز، والتفاعلات الرئيسية.",
+        "isLight": false
+      },
+      {
+        "id": "champagne-gold",
+        "nameAr": "الذهبي الشامبين",
+        "nameEn": "Champagne Gold",
+        "hex": "#C9A26B",
+        "cssVar": "--gold",
+        "role": "اللمسة الفاخرة والحدود",
+        "usage": "إطار الختم الدائري، التفاصيل الزخرفية، الفواصل والأيقونات المميزة.",
+        "isLight": true
+      },
+      {
+        "id": "soft-black",
+        "nameAr": "الأسود الناعم",
+        "nameEn": "Soft Black",
+        "hex": "#1F191C",
+        "cssVar": "--ink",
+        "role": "النصوص الداكنة والختم والفوتر",
+        "usage": "خلفية ختم اللوجو، العناوين القوية، نصوص القراءة عالية التباين، والفوتر.",
+        "isLight": false
+      },
+      {
+        "id": "satin-blush",
+        "nameAr": "الساتان الوردي الناعم",
+        "nameEn": "Satin Blush",
+        "hex": "#F7ECF0",
+        "cssVar": "--bg-alt",
+        "role": "خلفيات الأقسام التبادلية",
+        "usage": "فصل الأقسام بنعومة مستوحاة من خلفية الساتان في اللوجو بدون خطوط قاسية.",
+        "isLight": true
+      },
+      {
+        "id": "deep-velvet",
+        "nameAr": "الوردي الداكن (Hover)",
+        "nameEn": "Deep Velvet Pink",
+        "hex": "#A6365E",
+        "cssVar": "--primary-dark",
+        "role": "حالة التحويم وتباين النصوص",
+        "usage": "تغميق الأزرار عند التمرير، والأسعار، والعناوين الوردية عالية الوضوح.",
+        "isLight": false
+      },
+      {
+        "id": "rose-border",
+        "nameAr": "حدود الروز الناعمة",
+        "nameEn": "Soft Rose Border",
+        "hex": "#ECDCE2",
+        "cssVar": "--border",
+        "role": "حدود الكروت والحقول",
+        "usage": "إطارات كروت المنتجات، شريط الفلاتر، وحقول الإدخال.",
+        "isLight": true
+      },
+      {
+        "id": "whatsapp-emerald",
+        "nameAr": "أخضر واتساب",
+        "nameEn": "WhatsApp Emerald",
+        "hex": "#167F45",
+        "cssVar": "--whatsapp",
+        "role": "زر إرسال الطلب النهائي فقط",
+        "usage": "مخصص حصرياً لزر التأكيد والإرسال عبر واتساب لضمان أعلى تباين وثقة.",
+        "isLight": false
+      }
+    ]
+  },
+  "governorates": [
+    "القاهرة",
+    "الجيزة",
+    "الإسكندرية",
+    "القليوبية",
+    "المنوفية",
+    "الغربية",
+    "الدقهلية",
+    "الشرقية",
+    "البحيرة",
+    "كفر الشيخ",
+    "دمياط",
+    "بورسعيد",
+    "الإسماعيلية",
+    "السويس",
+    "الفيوم",
+    "بني سويف",
+    "المنيا",
+    "أسيوط",
+    "سوهاج",
+    "قنا",
+    "الأقصر",
+    "أسوان",
+    "البحر الأحمر",
+    "مطروح"
+  ],
+  "giftsByBudget": [
+    {
+      "maxBudget": 100,
+      "tag": "توفير وذوق",
+      "title": "هدايا تحت 100 ج.م",
+      "description": "إكسسوارات ناعمة، توك ساتان، ليب أويل ومستلزمات لطيفة"
+    },
+    {
+      "maxBudget": 250,
+      "tag": "الأكثر اختياراً",
+      "title": "هدايا تحت 250 ج.م",
+      "description": "برفانات مميزة، عقود، ساعات أنيقة وألعاب أطفال"
+    },
+    {
+      "maxBudget": 500,
+      "tag": "بوكسات ومجموعات",
+      "title": "هدايا تحت 500 ج.م",
+      "description": "مجموعات هدايا جاهزة، فوانيس رمضان، وأطقم كاملة"
+    }
+  ],
+  "collections": [
+    { "id": "bestseller", "label": "الأكثر طلباً" },
+    { "id": "new", "label": "وصل حديثاً" },
+    { "id": "offers", "label": "العروض والتوفير" },
+    { "id": "gifts", "label": "ركن الهدايا" },
+    { "id": "wholesale", "label": "الجملة والكميات" }
+  ],
+  "bestsellerTabs": [
+    { "id": "all", "label": "الكل" },
+    { "id": "accessories", "label": "إكسسوارات" },
+    { "id": "perfumes", "label": "برفانات" },
+    { "id": "beauty", "label": "تجميل" },
+    { "id": "kids", "label": "ألعاب" }
+  ],
+  "categories": [
+    {
+      "id": "accessories",
+      "image": "/images/categories/accessories.jpg",
+      "name": "الإكسسوارات الحريمي",
+      "iconName": "gem",
+      "subCategories": ["أساور", "حلقان", "سلاسل", "خواتم", "إكسسوارات متنوعة"]
+    },
+    {
+      "id": "hair",
+      "image": "/images/categories/hair.jpg",
+      "name": "التوك ومستلزمات الشعر",
+      "iconName": "ribbon",
+      "subCategories": ["كروت التوك", "ربطات واستيكات", "توك قطيفة وساتان", "دبابيس وكليبسات", "أطقم وتشكيلات بناتي"]
+    },
+    {
+      "id": "beauty",
+      "image": "/images/categories/beauty.jpg",
+      "name": "مستحضرات التجميل والعناية",
+      "iconName": "sparkles",
+      "subCategories": ["العناية بالبشرة", "العناية بالشعر", "العناية بالجسم", "أدوات التجميل", "مستلزمات متنوعة"]
+    },
+    {
+      "id": "perfumes",
+      "image": "/images/categories/perfumes.jpg",
+      "name": "البرفانات",
+      "iconName": "spray",
+      "subCategories": ["برفانات حريمي", "برفانات رجالي", "برفانات أطفال", "برفانات شرقي", "بودي سبلاش", "معطرات جسم", "معطرات ملابس", "مجموعات هدايا"]
+    },
+    {
+      "id": "kids",
+      "image": "/images/categories/kids.jpg",
+      "name": "الأطفال والألعاب",
+      "iconName": "gamepad",
+      "subCategories": ["ألعاب أولاد", "ألعاب بنات", "مسدسات وألعاب حركة", "عربيات وألعاب سيارات", "ألعاب تعليمية وذكاء", "مكعبات وألعاب تركيب", "ألعاب موسيقية", "ألعاب جماعية وترفيهية", "كور"]
+    },
+    {
+      "id": "watches-glasses",
+      "image": "/images/categories/watches-glasses.jpg",
+      "name": "الساعات والنظارات",
+      "iconName": "watch",
+      "subCategories": ["ساعات حريمي", "نظارات", "أطقم أطفال (ساعة + نظارة)"]
+    },
+    {
+      "id": "misc",
+      "image": "/images/categories/misc.jpg",
+      "name": "الخردوات",
+      "iconName": "wrench",
+      "miscTabs": [
+        {
+          "id": "personal",
+          "label": "عناية شخصية وأدوات شعر",
+          "subs": ["فرش شعر", "أمشاط شعر", "ماكينات حلاقة", "قصافات", "مقصات", "سلاكات وودّانات", "فرش ومعجون أسنان"]
+        },
+        {
+          "id": "home",
+          "label": "مستلزمات منزلية ويومية",
+          "subs": ["ورنيش أحذية", "أشرطة لاصقة", "بخور", "مرايات", "أقفال", "ولاعات غاز"]
+        },
+        {
+          "id": "sewing",
+          "label": "إبرة وخيط ومنوعات",
+          "subs": ["دبابيس", "إبرة + خيط", "منتجات متنوعة"]
+        }
+      ],
+      "subCategories": [
+        "فرش شعر", "أمشاط شعر", "ماكينات حلاقة", "قصافات", "مقصات", "دبابيس",
+        "إبرة + خيط", "سلاكات وودّانات", "ورنيش أحذية", "أشرطة لاصقة", "بخور",
+        "مرايات", "أقفال", "ولاعات غاز", "فرش ومعجون أسنان", "منتجات متنوعة"
+      ]
+    },
+    {
+      "id": "ramadan",
+      "image": "/images/categories/ramadan.jpg",
+      "name": "شغل رمضان",
+      "seasonal": true,
+      "iconName": "moon",
+      "subCategories": ["فانوس خشب كبير", "فانوس خشب صغير", "داليات", "فانوس زيت", "فانوس لعبة موسيقى", "أفرع زينة", "أفرع نور", "مفارش"]
+    },
+    {
+      "id": "varieties",
+      "image": "/images/categories/varieties.jpg",
+      "name": "منتجات متنوعة",
+      "iconName": "layers",
+      "subCategories": ["منظمات وأدوات منزلية", "توزيعات ومناسبات", "عروض الجملة المتنوعة", "مستلزمات يومية متنوعة"]
+    }
+  ],
+  "products": [
+    {
+      "id": "KM-ACC-001",
+      "sku": "KM-001",
+      "name": "عقد فراشة ذهبي ناعم",
+      "category": "accessories",
+      "subCategory": "سلاسل",
+      "collections": ["bestseller", "gifts"],
+      "price": 185,
+      "oldPrice": null,
+      "badge": "الأكثر طلباً",
+      "visualType": "necklace",
+      "shortDescription": "سلسلة خفيفة بدلاية فراشة أنيقة تناسب الخروجات اليومية والهدايا.",
+      "specs": ["طلاء مقاوم لتغير اللون", "سلسلة بطول قابل للتعديل", "وزن خفيف مريح طوال اليوم"],
+      "variants": [
+        { "id": "gold", "name": "ذهبي شامبين", "hex": "#C9A26B", "stock": 6 },
+        { "id": "silver", "name": "فضي", "hex": "#C0C5CE", "stock": 4 }
+      ],
+      "wholesaleTiers": [
+        { "id": "quarter-dozen", "label": "ربع دستة (3 قطع)", "units": 3, "price": 495 },
+        { "id": "half-dozen", "label": "نص دستة (6 قطع)", "units": 6, "price": 930 },
+        { "id": "full-dozen", "label": "دستة كاملة (12 قطعة)", "units": 12, "price": 1740 }
+      ],
+      "related": ["KM-ACC-002", "KM-ACC-003", "KM-PRF-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-ACC-002",
+      "sku": "KM-002",
+      "name": "أسورة ستانلس بخرز لولي",
+      "category": "accessories",
+      "subCategory": "أساور",
+      "collections": ["bestseller", "new"],
+      "price": 95,
+      "oldPrice": 120,
+      "badge": null,
+      "visualType": "bracelet",
+      "shortDescription": "أسورة رقيقة تجمع بين الستانلس واللولي الناعم لإطلالة هادئة.",
+      "specs": ["ستانلس ضد الصدأ", "قفل محكم وآمن"],
+      "variants": [
+        { "id": "pearl-gold", "name": "ذهبي × لولي", "hex": "#C9A26B", "stock": 2 },
+        { "id": "pearl-rose", "name": "روز بينك", "hex": "#C84B76", "stock": 0 }
+      ],
+      "related": ["KM-ACC-001", "KM-ACC-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-ACC-003",
+      "sku": "KM-003",
+      "name": "حلق هوب مبروم متوسط",
+      "category": "accessories",
+      "subCategory": "حلقان",
+      "collections": ["offers"],
+      "price": 75,
+      "oldPrice": 95,
+      "badge": null,
+      "visualType": "earring",
+      "shortDescription": "حلق دائري كلاسيك خفيف على الأذن يناسب الكاجوال والسواريه.",
+      "specs": ["خامة خفيفة لا تسبب حساسية", "إغلاق كبس سريع"],
+      "variants": [{ "id": "gold", "name": "ذهبي شامبين", "hex": "#C9A26B", "stock": 10 }],
+      "related": ["KM-ACC-001", "KM-ACC-002"],
+      "isActive": true
+    },
+    {
+      "id": "KM-HR-001",
+      "sku": "KM-004",
+      "name": "توكة ساتان ناعمة للشعر",
+      "category": "hair",
+      "subCategory": "توك قطيفة وساتان",
+      "collections": ["bestseller"],
+      "price": 35,
+      "oldPrice": null,
+      "badge": "الأكثر طلباً",
+      "visualType": "scrunchie",
+      "shortDescription": "توكة ساتان تحافظ على الشعر من الهيشان والتقصف بألوان هادئة.",
+      "specs": ["قماش ساتان ناعم", "أستيك متين لا يشد الشعر"],
+      "variants": [
+        { "id": "pink", "name": "وردي مخملي", "hex": "#C84B76", "stock": 12 },
+        { "id": "champagne", "name": "شامبين ذهبي", "hex": "#C9A26B", "stock": 8 },
+        { "id": "soft-black", "name": "أسود ناعم", "hex": "#1F191C", "stock": 5 }
+      ],
+      "wholesaleTiers": [
+        { "id": "quarter-dozen", "label": "ربع دستة (3 قطع)", "units": 3, "price": 90 },
+        { "id": "half-dozen", "label": "نص دستة (6 قطع)", "units": 6, "price": 165 },
+        { "id": "full-dozen", "label": "دستة كاملة (12 قطعة)", "units": 12, "price": 300 }
+      ],
+      "related": ["KM-HR-002", "KM-HR-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-HR-002",
+      "sku": "KM-005",
+      "name": "طقم كليبسات بناتي (6 قطع)",
+      "category": "hair",
+      "subCategory": "دبابيس وكليبسات",
+      "collections": ["new"],
+      "price": 65,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "clips",
+      "shortDescription": "مجموعة كليبسات بألوان باستيل هادئة تثبت الشعر بلطف.",
+      "specs": ["6 قطع متنوعة", "مناسبة للشعر الخفيف والمتوسط"],
+      "variants": [{ "id": "mix", "name": "ألوان مشكلة", "hex": "#DF82A3", "stock": 9 }],
+      "related": ["KM-HR-001", "KM-HR-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-HR-003",
+      "sku": "KM-006",
+      "name": "كارت توك واستيكات ألوان",
+      "category": "hair",
+      "subCategory": "كروت التوك",
+      "collections": [],
+      "price": 45,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "scrunchie",
+      "shortDescription": "كارت عملي يحتوي على استيكات يومية قوية للاستخدام اليومي.",
+      "specs": ["خامة مرنة عالية التحمل", "مناسب للبنات والمدارس"],
+      "variants": [{ "id": "multi", "name": "متعدد الألوان", "hex": "#C84B76", "stock": 15 }],
+      "related": ["KM-HR-001", "KM-HR-002"],
+      "isActive": true
+    },
+    {
+      "id": "KM-BTY-001",
+      "sku": "KM-007",
+      "name": "ليب أويل مرطب بلمعة طبيعية",
+      "category": "beauty",
+      "subCategory": "أدوات التجميل",
+      "collections": ["bestseller", "new"],
+      "price": 115,
+      "oldPrice": null,
+      "badge": "الأكثر طلباً",
+      "visualType": "lipoil",
+      "shortDescription": "زيت شفاه بتركيبة خفيفة يمنح ترطيباً ولمعة زجاجية بدون لزوجة.",
+      "specs": ["غني بفيتامين E", "أداة توزيع عريضة وناعمة"],
+      "variants": [
+        { "id": "clear", "name": "شفاف وردي", "hex": "#F4C2D2", "stock": 8 },
+        { "id": "berry", "name": "وردي توتي", "hex": "#C84B76", "stock": 5 }
+      ],
+      "related": ["KM-BTY-002", "KM-BTY-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-BTY-002",
+      "sku": "KM-008",
+      "name": "طقم فرش مكياج ناعمة (5 قطع)",
+      "category": "beauty",
+      "subCategory": "أدوات التجميل",
+      "collections": ["gifts", "offers"],
+      "price": 195,
+      "oldPrice": 240,
+      "badge": null,
+      "visualType": "brush",
+      "shortDescription": "فرش بشعيرات صناعية فائقة النعومة للوجه والعيون مع جراب أنيق.",
+      "specs": ["5 فرش أساسية", "سهلة الغسل ولا تتساقط"],
+      "variants": [{ "id": "rose", "name": "وردي × ذهبي", "hex": "#C84B76", "stock": 7 }],
+      "related": ["KM-BTY-001", "KM-BTY-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-BTY-003",
+      "sku": "KM-009",
+      "name": "بيوتي بلندر إسفنجة دمج",
+      "category": "beauty",
+      "subCategory": "أدوات التجميل",
+      "collections": [],
+      "price": 55,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "sponge",
+      "shortDescription": "إسفنجة دمج ناعمة لتوزيع الفاونديشن والكونسيلر بلمسة طبيعية.",
+      "specs": ["تتضاعف عند التبليل", "لا تمتص كمية كبيرة من المنتج"],
+      "variants": [{ "id": "blush", "name": "روز باودر", "hex": "#DF82A3", "stock": 14 }],
+      "related": ["KM-BTY-002", "KM-BTY-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-PRF-001",
+      "sku": "KM-010",
+      "name": "برفان فانيلا ومسك حريمي (50 مل)",
+      "category": "perfumes",
+      "subCategory": "برفانات حريمي",
+      "collections": ["bestseller", "gifts"],
+      "price": 240,
+      "oldPrice": null,
+      "badge": "الأكثر طلباً",
+      "visualType": "perfume",
+      "shortDescription": "رائحة دافئة وهادئة تجمع الفانيلا مع المسك الأبيض بثبات ممتاز.",
+      "specs": ["حجم 50 مل", "ثبات يدوم لساعات", "زجاجة أنيقة مناسبة للإهداء"],
+      "variants": [{ "id": "50ml", "name": "50 مل", "hex": "#C84B76", "stock": 9 }],
+      "related": ["KM-PRF-002", "KM-PRF-003", "KM-ACC-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-PRF-002",
+      "sku": "KM-011",
+      "name": "بودي سبلاش زهور الكرز (250 مل)",
+      "category": "perfumes",
+      "subCategory": "بودي سبلاش",
+      "collections": ["new"],
+      "price": 145,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "perfume",
+      "shortDescription": "معطر جسم منعش للاستخدام اليومي بعد الشاور برائحة زهور ناعمة.",
+      "specs": ["حجم 250 مل اقتصادي", "لطيف على البشرة"],
+      "variants": [{ "id": "cherry", "name": "زهور الكرز", "hex": "#DF6B93", "stock": 11 }],
+      "related": ["KM-PRF-001", "KM-PRF-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-PRF-003",
+      "sku": "KM-012",
+      "name": "بوكس هدية برفان + بودي سبلاش",
+      "category": "perfumes",
+      "subCategory": "مجموعات هدايا",
+      "collections": ["gifts", "offers"],
+      "price": 380,
+      "oldPrice": 440,
+      "badge": null,
+      "visualType": "giftbox",
+      "shortDescription": "مجموعة هدايا جاهزة في بوكس أنيق تضم برفان حريمي وبودي سبلاش.",
+      "specs": ["تغليف بوكس شيك جاهز للإهداء", "وفر حقيقي مقارنة بالشراء المنفصل"],
+      "variants": [{ "id": "classic", "name": "تشكيلة فانيلا وورد", "hex": "#C84B76", "stock": 2 }],
+      "related": ["KM-PRF-001", "KM-WG-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-PRF-004",
+      "sku": "KM-013",
+      "name": "برفان عود شرقي فاخر (رجالي)",
+      "category": "perfumes",
+      "subCategory": "برفانات رجالي",
+      "collections": ["gifts"],
+      "price": 290,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "perfume",
+      "shortDescription": "عطر شرقي قوي بلمسات العود والعنبر مناسب للمناسبات والهدايا الرجالي.",
+      "specs": ["حجم 100 مل", "تركيز Eau de Parfum"],
+      "variants": [{ "id": "oud", "name": "عود وعنبر", "hex": "#1F191C", "stock": 0 }],
+      "related": ["KM-PRF-003", "KM-PRF-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-KID-001",
+      "sku": "KM-014",
+      "name": "مكعبات تركيب تعليمية (60 قطعة)",
+      "category": "kids",
+      "subCategory": "مكعبات وألعاب تركيب",
+      "collections": ["bestseller", "gifts"],
+      "price": 165,
+      "oldPrice": null,
+      "badge": "الأكثر طلباً",
+      "visualType": "blocks",
+      "shortDescription": "مكعبات آمنة تنمّي ذكاء وإبداع الأطفال مع شنطة تخزين عملية.",
+      "specs": ["60 قطعة بألوان جذابة", "بلاستيك آمن بحواف ناعمة", "مناسب من 3 سنوات"],
+      "variants": [{ "id": "std", "name": "علبة 60 قطعة", "hex": "#C84B76", "stock": 8 }],
+      "related": ["KM-KID-002", "KM-KID-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-KID-002",
+      "sku": "KM-015",
+      "name": "عربية سباق بحركة سحب للخلف",
+      "category": "kids",
+      "subCategory": "عربيات وألعاب سيارات",
+      "collections": [],
+      "price": 85,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "car",
+      "shortDescription": "عربية سباق متينة تعمل بالسحب للخلف بدون بطاريات.",
+      "specs": ["هيكل متين مقاوم للصدمات", "مناسبة للأولاد من 3 سنوات"],
+      "variants": [
+        { "id": "pink", "name": "وردي رياضي", "hex": "#C84B76", "stock": 6 },
+        { "id": "black", "name": "أسود × ذهبي", "hex": "#1F191C", "stock": 5 }
+      ],
+      "related": ["KM-KID-001", "KM-KID-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-KID-003",
+      "sku": "KM-016",
+      "name": "لعبة ذكاء خشبية مطابقة الأشكال",
+      "category": "kids",
+      "subCategory": "ألعاب تعليمية وذكاء",
+      "collections": ["new", "gifts"],
+      "price": 135,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "blocks",
+      "shortDescription": "لعبة مونتيسوري خشبية لتعليم الأشكال والألوان وتقوية التركيز.",
+      "specs": ["خشب طبيعي ناعم", "ألوان آمنة للأطفال"],
+      "variants": [{ "id": "wood", "name": "خشبي شامبين", "hex": "#C9A26B", "stock": 7 }],
+      "related": ["KM-KID-001", "KM-WG-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-WG-001",
+      "sku": "KM-017",
+      "name": "ساعة حريمي كلاسيك بإطار ذهبي",
+      "category": "watches-glasses",
+      "subCategory": "ساعات حريمي",
+      "collections": ["bestseller", "gifts"],
+      "price": 275,
+      "oldPrice": 320,
+      "badge": null,
+      "visualType": "watch",
+      "shortDescription": "ساعة يد أنيقة بمينا عاجي وسوار جلد مريح تناسب كل الإطلالات.",
+      "specs": ["مينا كلاسيك واضح", "سوار جلد ناعم قابل للتعديل", "تأتي في علبة أنيقة"],
+      "variants": [
+        { "id": "rose-gold", "name": "وردي مخملي", "hex": "#C84B76", "stock": 5 },
+        { "id": "black", "name": "أسود ناعم", "hex": "#1F191C", "stock": 4 }
+      ],
+      "related": ["KM-ACC-001", "KM-WG-002"],
+      "isActive": true
+    },
+    {
+      "id": "KM-WG-002",
+      "sku": "KM-018",
+      "name": "نظارة شمس كات آي عصرية",
+      "category": "watches-glasses",
+      "subCategory": "نظارات",
+      "collections": ["new"],
+      "price": 155,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "glasses",
+      "shortDescription": "نظارة شمس خفيفة بتصميم عصري مع جراب حماية قماشي.",
+      "specs": ["عدسات مريحة للعين", "إطار خفيف الوزن"],
+      "variants": [{ "id": "pink-tint", "name": "وردي شامبين", "hex": "#C84B76", "stock": 6 }],
+      "related": ["KM-WG-001", "KM-ACC-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-WG-003",
+      "sku": "KM-019",
+      "name": "طقم أطفال (ساعة + نظارة شمس)",
+      "category": "watches-glasses",
+      "subCategory": "أطقم أطفال (ساعة + نظارة)",
+      "collections": ["gifts"],
+      "price": 125,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "watch",
+      "shortDescription": "طقم هدية لطيف للأطفال يجمع ساعة ديجيتال ونظارة شمس متناسقة.",
+      "specs": ["ساعة بسوار سيليكون مريح", "نظارة آمنة للأطفال"],
+      "variants": [
+        { "id": "girls", "name": "بناتي وردي", "hex": "#C84B76", "stock": 7 },
+        { "id": "boys", "name": "أولادي أسود", "hex": "#1F191C", "stock": 6 }
+      ],
+      "related": ["KM-KID-001", "KM-KID-002"],
+      "isActive": true
+    },
+    {
+      "id": "KM-MSC-001",
+      "sku": "KM-020",
+      "name": "فرشاة شعر لفك التشابك بلطف",
+      "category": "misc",
+      "subCategory": "فرش شعر",
+      "collections": ["bestseller"],
+      "price": 68,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "comb",
+      "shortDescription": "فرشاة بأسنان مرنة تفك تشابك الشعر المبلل والجاف بدون تقصف.",
+      "specs": ["مقبض مريح لليد", "مناسبة لجميع أنواع الشعر"],
+      "variants": [{ "id": "blush", "name": "وردي فاتح", "hex": "#F2B8CB", "stock": 12 }],
+      "related": ["KM-MSC-002", "KM-HR-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-MSC-002",
+      "sku": "KM-021",
+      "name": "مراية جيب مزدوجة أنيقة",
+      "category": "misc",
+      "subCategory": "مرايات",
+      "collections": [],
+      "price": 48,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "mirror",
+      "shortDescription": "مراية شنطة خفيفة بوجهين (عادي ومكبر) بتصميم بسيط.",
+      "specs": ["مقاس عملي للشنطة", "إغلاق محكم"],
+      "variants": [{ "id": "black-gold", "name": "أسود × ذهبي", "hex": "#1F191C", "stock": 16 }],
+      "related": ["KM-MSC-001", "KM-BTY-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-MSC-003",
+      "sku": "KM-022",
+      "name": "طقم إبرة وخيط للطوارئ (12 لون)",
+      "category": "misc",
+      "subCategory": "إبرة + خيط",
+      "collections": [],
+      "price": 42,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "sewing",
+      "shortDescription": "علبة خياطة عملية تحتوي على بكرات خيط وإبر ومقص صغير.",
+      "specs": ["12 لون أساسي", "علبة منظمة للبيت والسفر"],
+      "variants": [{ "id": "std", "name": "علبة كاملة", "hex": "#C9A26B", "stock": 14 }],
+      "related": ["KM-MSC-002", "KM-MSC-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-RAM-001",
+      "sku": "KM-023",
+      "name": "فانوس خشب كبير مضيء بتصميم إسلامي",
+      "category": "ramadan",
+      "subCategory": "فانوس خشب كبير",
+      "collections": ["bestseller", "gifts", "new"],
+      "price": 220,
+      "oldPrice": 260,
+      "badge": "الأكثر طلباً",
+      "visualType": "lantern",
+      "shortDescription": "فانوس خشب أرابيسك مقاس كبير مع وحدة إضاءة دافئة لجو رمضان.",
+      "specs": ["ارتفاع 35 سم", "تقطيع ليزر دقيق", "يعمل بالبطاريات أو وصلة إضاءة"],
+      "variants": [{ "id": "gold-wood", "name": "خشبي شامبين", "hex": "#C9A26B", "stock": 9 }],
+      "related": ["KM-RAM-002", "KM-PRF-003"],
+      "isActive": true
+    },
+    {
+      "id": "KM-RAM-002",
+      "sku": "KM-024",
+      "name": "فرع نور رمضان ورم (3 متر)",
+      "category": "ramadan",
+      "subCategory": "أفرع نور",
+      "collections": ["new"],
+      "price": 70,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "lights",
+      "shortDescription": "فرع إضاءة دافئة (Warm White) لتزيين البلكونة والغرفة في رمضان.",
+      "specs": ["طول 3 متر", "إضاءة هادئة موفرة للطاقة"],
+      "variants": [{ "id": "warm", "name": "إضاءة دافئة", "hex": "#E6B85C", "stock": 18 }],
+      "related": ["KM-RAM-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-VAR-001",
+      "sku": "KM-025",
+      "name": "منظم مكياج وإكسسوارات شفاف (متعدد الأدراج)",
+      "category": "varieties",
+      "subCategory": "منظمات وأدوات منزلية",
+      "collections": ["bestseller", "new", "wholesale"],
+      "price": 140,
+      "oldPrice": null,
+      "badge": "جديد",
+      "visualType": "giftbox",
+      "shortDescription": "منظم عملي أنيق لترتيب الإكسسوارات ومستحضرات التجميل — متاح قطاعي وجملة.",
+      "specs": ["خامة أكريليك متينة", "تصميم مقسم لسهولة الترتيب", "متوفر بباقات جملة للتجار"],
+      "variants": [
+        { "id": "ivory", "name": "عاجي شفاف", "hex": "#FDF9FA", "stock": 20 },
+        { "id": "pink", "name": "وردي ناعم", "hex": "#DF82A3", "stock": 15 }
+      ],
+      "wholesaleTiers": [
+        { "id": "quarter-dozen", "label": "ربع دستة (3 قطع)", "units": 3, "price": 375 },
+        { "id": "half-dozen", "label": "نص دستة (6 قطع)", "units": 6, "price": 720 },
+        { "id": "full-dozen", "label": "دستة كاملة (12 قطعة)", "units": 12, "price": 1350 }
+      ],
+      "related": ["KM-BTY-002", "KM-ACC-001"],
+      "isActive": true
+    },
+    {
+      "id": "KM-VAR-002",
+      "sku": "KM-026",
+      "name": "باكدج توزيعات هدايا وأفراح (متنوع)",
+      "category": "varieties",
+      "subCategory": "توزيعات ومناسبات",
+      "collections": ["gifts", "wholesale"],
+      "price": 40,
+      "oldPrice": null,
+      "badge": null,
+      "visualType": "giftbox",
+      "shortDescription": "توزيعات لطيفة جاهزة للمناسبات والهدايا — متاحة بالقطعة وبأسعار الجملة.",
+      "specs": ["مناسب للتوزيعات والمناسبات", "خصومات خاصة للربع ونص الدستة والدستة"],
+      "variants": [{ "id": "mix", "name": "تشكيلة ألوان", "hex": "#C84B76", "stock": 40 }],
+      "wholesaleTiers": [
+        { "id": "quarter-dozen", "label": "ربع دستة (3 قطع)", "units": 3, "price": 105 },
+        { "id": "half-dozen", "label": "نص دستة (6 قطع)", "units": 6, "price": 195 },
+        { "id": "full-dozen", "label": "دستة كاملة (12 قطعة)", "units": 12, "price": 360 }
+      ],
+      "related": ["KM-PRF-003", "KM-HR-001"],
+      "isActive": true
+    }
+  ]
+}
